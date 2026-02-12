@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE timetable SYSTEM "file.dtd">
+<timetable>
+    <lessions>
+        <lession no = "1" complex = "alabuga2">
+            <date>
+
+            </date>
+            <time>
+
+            </time>
+        </lession>
+        <lession no = "12" complex = "alabuga1">
+            <date>
+
+            </date>
+            <time>
+
+            </time>
+        </lession>
+        <lession no = "123" complex = "alabuga1">
+            <date>
+
+            </date>
+            <time>
+
+            </time>
+        </lession>
+    </lessions>
+
+    <complexes>
+        <complex code = "alabuga1">
+            <name>
+
+            </name>
+            <adress>
+            
+            </adress>
+        </complex>
+
+        <complex code = "alabuga2">
+            <name>
+
+            </name>
+            <adress>
+            
+            </adress>
+        </complex>
+    </complexes>
+</timetable>
