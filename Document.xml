@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<notebook xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+          xsi:noNamespaceSchemaLocation="notebook.xsd">
+          
+    <offices>
+        <office code="001">Офис "Ромашка" на Левом берегу</office>
+        <office code="042">Подземный офис в бункере</office>
+        <office code="999">Офис на дереве</office>
+        <office code="007">Секретный офис агента</office>
+    </offices>
+
+    <person id="id_001" office="001">
+        <name>
+            <first>Васисуалий</first>
+            <surname>Лоханкин</surname>
+        </name>
+        <address>
+            <city>Урюпинск</city>
+            <street>ул. Бульварная, д. 0</street>
+            <index>123456</index>
+        </address>
+        <phones>
+            <phone type="work">123-45-67</phone>
+            <phone type="home">765-43-21</phone>
+            <phone>000-00-00</phone>
+        </phones>
+    </person>
+
+    <person id="id_002" office="042">
+        <name>
+            <first>Акакий</first>
+            <surname>Башмачников</surname>
+        </name>
+        <address>
+            <street>проезд Шишкина, д. 10</street>
+            <index>654321</index>
+            <city>Верхние Козявки</city>
+        </address>
+        <phones>
+            <phone type="home">111-22-33</phone>
+        </phones>
+    </person>
+
+    <person id="id_003" office="999">
+        <name>
+            <first>Козьма</first>
+            <surname>Прутков</surname>
+        </name>
+        <address>
+            <city>Мухосранск</city>
+            <street>ул. 8 Марта, д. 25</street>
+            <index>777777</index>
+        </address>
+        <phones>
+
+        </phones>
+    </person>
+
+    <person id="id_004" office="007">
+        <name>
+            <first>Иван</first>
+            <surname>Дурак</surname>
+        </name>
+        <address>
+            <index>555555</index>
+            <city>Тьмутаракань</city>
+            <street>ул. Ленина, д. 666</street>
+        </address>
+        <phones>
+            <phone type="work">999-99-99</phone>
+            <phone type="home">888-88-88</phone>
+            <phone>777-77-77</phone>
+            <phone>666-66-66</phone>
+        </phones>
+    </person>
+
+</notebook>
